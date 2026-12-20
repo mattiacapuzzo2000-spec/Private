@@ -42,7 +42,7 @@ Started 20 Dec 2026. Budget: within the 5-hour window, at most about 35% of the 
 
 ## Status
 - [x] Phase 1 workers H1-H8 (done 20 Dec; H2 and H3 superseded by protocol v2: H2b, H3b)
-- [ ] Boundary test v2 (H2b, H3b)
-- [ ] Phase 2 managers M1 (waits for H2b, H3b), M2 (running)
-- [ ] Phase 3 audits H9, H10 and QA M3
-- [ ] CEO integration, Word files, commit
+- [x] Boundary test v2 (H2b, H3b): 26 products
+- [x] Phase 2 managers M1, M2
+- [x] Phase 3 audits H9 (118 claims), H10 (173 claims) and QA M3
+- [x] CEO integration, Word files (`word/`), notes for Mattia (`note_per_mattia.md`), commit (20 Dec 2026)

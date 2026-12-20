@@ -46,7 +46,21 @@ function table(rows) {
     rows.forEach((r) => r.forEach((c, j) => { len[j] += Math.min(c.length, 220); }));
     const w = len.map((l) => Math.max(l, 1));
     const tot = w.reduce((a, b) => a + b, 0);
-    widths = w.map((x) => Math.max(1100, Math.round((x / tot) * CONTENT_WIDTH)));
+    const minW = Math.min(1100, Math.floor((CONTENT_WIDTH / n) * 0.5));
+    // each column at least as wide as its longest word (9 pt text, about 100 twips per character, plus cell margins)
+    const wordMin = Array(n).fill(0);
+    rows.forEach((r) => r.forEach((c, j) => {
+      const longest = Math.max(0, ...c.replace(/\*/g, "").split(/\s+/).map((x) => x.length));
+      wordMin[j] = Math.max(wordMin[j], Math.min(longest, 22) * 100 + 220);
+    }));
+    const floor = wordMin.map((m) => Math.max(m, minW));
+    widths = w.map((x, j) => Math.max(floor[j], Math.round((x / tot) * CONTENT_WIDTH)));
+    let excess = widths.reduce((a, b) => a + b, 0) - CONTENT_WIDTH;
+    if (excess > 0) {
+      const slack = widths.map((x, j) => x - floor[j]);
+      const totSlack = slack.reduce((a, b) => a + b, 0);
+      widths = widths.map((x, j) => (totSlack > 0 ? x - Math.round((slack[j] / totSlack) * Math.min(excess, totSlack)) : x));
+    }
     const diff = CONTENT_WIDTH - widths.reduce((a, b) => a + b, 0);
     widths[widths.indexOf(Math.max(...widths))] += diff;
   } else {
@@ -85,6 +99,8 @@ function parse(md) {
       blocks.push(new Paragraph({ children: [new PageBreak()] }));
     } else if (line.startsWith("= ")) {
       blocks.push(new Paragraph({ spacing: { after: 100 }, indent: { left: 567, hanging: 567 }, children: runs(line.slice(2)) }));
+    } else if (line.startsWith("> ")) {
+      blocks.push(new Paragraph({ spacing: { before: 120, after: 160, line: 276 }, indent: { left: 567, right: 567 }, alignment: AlignmentType.JUSTIFIED, children: runs(line.slice(2), { italics: true }) }));
     } else if (line.startsWith("### ")) {
       blocks.push(new Paragraph({ heading: HeadingLevel.HEADING_3, children: runs(line.slice(4)) }));
     } else if (inRefs && !line.startsWith("#")) {

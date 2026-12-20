@@ -1,0 +1,26 @@
+# Differences from the setup document
+
+For the next call with the supervisor. The setup document is `lavoro/documento_impostazione/content_v4.md`, already sent. The list merges the M1 and M2 reviews and the M3 checks of 20 December 2026. It covers Chapters 1 and 2 only (the AI moves of 2023 to 2026 were not checked here). Each line gives the statement, what the evidence says, and the safe wording.
+
+## Contradicted or not supported
+
+1. Figma: "launched its design tool in the browser in 2016". Partly contradicted. The 2025 prospectus (424B4) says Figma Design launched in 2015. Figma's own blog of 10 December 2024 says 2016. Wikipedia, citing the press, gives an invite-only preview on 3 December 2015 and a first public release on 27 September 2016. Safe wording: "invite-only preview in 2015, public release in 2016".
+2. Figma: "In 2022 it sold paid editor seats ... with gross margins around 90%". The "around 90%" for 2022 is Adobe's unaudited statement of 15 September 2022 and should be attributed to Adobe. The first figure from a filed income statement is 91.2% for 2023, computed from the 424B4 (gross profit 460.4 over revenue 504.9, USD million). Per-editor prices are verified for 2022 only for Enterprise (USD 75) and FigJam (USD 5, and from USD 3). The 2022 prices of Professional and Organization are not verified.
+3. Canva: "Founded in Australia in 2012". Canva's own release says 2012, but its boilerplate says "Launched in 2013" and Wikipedia says 1 January 2013, Perth. Safe wording: "founded in 2012 (company statement), launched in 2013".
+4. Canva: "freemium model (Pro per person, Teams at a flat price)". The structure is documented only retrospectively. TechCrunch (3 September 2024, via the case file) reports a flat price for a group of up to 5 people and Canva's words that the original pricing "has remained unchanged for the last four years". No 2022 price page could be read, so no 2022 price should be quoted.
+5. Adobe Express: "It is the challenger to Canva". Not supported by a primary source. Adobe's 10-Ks for fiscal 2021 and 2022 do not name Canva. Only press framing was found, in search snippets. Safe wording: drop it, or attribute it to named press.
+6. Adobe Express: "Premium at USD 9.99 a month since 2021". Supported at launch (Adobe blog, 13 December 2021: USD 9.99 a month or USD 99 a year). The case file figure of USD 99.99 a year is wrong. The price in June 2022 is not verified. "Renamed in 2022" is supported: the 10-Q of 30 March 2022 says Creative Cloud Express and the 10-Q of 29 June 2022 says Adobe Express.
+7. Grammarly: "Started in 2009 as a grammar checker that works on top of other apps". Contradicted in part. Grammarly's About page says it began as "a grammar checker for students". The browser extension and the freemium model came later (the company gives no year; Wikipedia says freemium by 2015). The overlay model is a later feature.
+8. Grammarly: "The price did not move (USD 144 a year)". Not verified for 2022. USD 144 is from today's support page. The 2022 plans snapshot has not been read.
+9. Framework: "Linked changes in 2 or more components ... are a business model change (Foss & Saebi, 2017)". The abstract of Foss and Saebi supports only the point that the literature lacks construct clarity (150 articles). Their definition of change was not read. The 1 versus 2 or more rule is the thesis's own, and Chapter 2 says so. Safe wording: "the rule used here, which answers the construct clarity problem reported by Foss and Saebi (2017)".
+10. Chapter 1: "a test on about 20 products". The test covers 26 products: 20 from the Capterra lists (Stage A) plus 6 positive controls (Stage B). Result: 5 IN, 3 BORDERLINE, 18 OUT. A first run on Capterra's default order, which puts paid placements first, gave 0 of 20 and was discarded.
+
+## Wording that needs context, not a correction
+
+11. Population: the test reads criterion C2 (the vendor describes the product with a creation verb) on today's homepages, not on 2022 pages. The setup document says the population needs "a business model already in place in 2022", which is tested by C4 (an archived 2022 pricing or plans page). Nobody has read the snapshots yet.
+12. The synthesis of 30 October listed Wix, Miro and Notion as borderline. The test places Wix IN (cloud web development platform, sites published to the web) and Miro and Notion OUT on C2 (their homepages describe speed, alignment and a shared brain, not creation). A stricter reader could move Wix and Squarespace to borderline (3 IN, 5 BORDERLINE, 18 OUT).
+13. Gamma: "Launched in 2022" is supported. TechCrunch says the company was founded in late 2020 (founder's LinkedIn profile) and the product first launched in 2022. Chapter 1 treats it as a benchmark because no pre-AI business model is documented for it here.
+
+## Supported without change
+
+Figma founded in 2012; Adobe's offer of about USD 20 billion in 2022 and the 2023 termination (the 424B4 confirms it); Adobe Express born from Adobe Spark; Grammarly founded in 2009; the entrepreneurial formula from Parolini (2021) and Coda (2012, original 1984); Mell and Grance (2011) as the SaaS definition; Trello and monday.com as outside the population (Trello fails C2 on its homepage; monday.com failed C2 in the first run).
