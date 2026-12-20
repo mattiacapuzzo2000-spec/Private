@@ -12,7 +12,7 @@
 |---|---|---|
 | Product | Adobe Express: web and mobile, template-first content creation app (social posts, flyers, short videos, presentations, PDFs) for non-professionals | [V-open: S1, S5] |
 | Owner | Adobe Inc. (Nasdaq: ADBE), San Jose. Express revenue is **not reported separately** | [V-open: S31, transcript searched] |
-| Lineage | Adobe Spark (released 19 May 2016, unifying the mobile apps Adobe Post, Slate and Voice, plus web) > Creative Cloud Express (13 Dec 2021) > Adobe Express (name in use by 19 Jul 2022 at the latest; exact rename date not found) | [V-open: S2, S1]; rename bound [V-snippet: S39] |
+| Lineage | Adobe Spark (released 19 May 2016, unifying the mobile apps Adobe Post, Slate and Voice, plus web) > Creative Cloud Express (13 Dec 2021) > Adobe Express (rename between the Q1 FY2022 10-Q, signed 30 Mar 2022, which still says "Creative Cloud Express", and the Q2 FY2022 10-Q, signed 29 Jun 2022, which says "Adobe Express"; corrected 20 Dec 2026 per lavoro/capitoli/work/H6_adobe_express_2022.md) | [V-open: S2, S1]; rename bound [V-snippet: S39] |
 | Plans (2026) | Free; Premium (USD 9.99/month, 250 generative credits/month per user per Adobe pricing page snippet); Teams; Enterprise; Education (free for K-12) | Premium price and credits [V-snippet: S35]; Teams price conflicting across trackers (USD 4.99 to 7.99/seat) [V-snippet] |
 | Inclusion in bundles | Express Premium included in Creative Cloud All Apps and some single-app plans (2023 onward); included in Acrobat Studio (Aug 2025) | [V-open: S6, S23]; [V-snippet: S11] |
 | Generative AI | Firefly-powered features since 2023; generative credits since 13 Sep 2023 | [V-open: S5, S6] |
@@ -56,7 +56,7 @@ The framework follows the course's "entrepreneurial formula" (Parolini 2021): WH
 - Product-led freemium acquisition, inside a portfolio company with large existing traffic.
 
 **ECONOMIC MODEL**
-- Freemium: free tier plus Premium at USD 9.99/month [V-open: S1] (USD 99.99/year [V-snippet: S35 and trackers]; verify on the t0 snapshot below).
+- Freemium: free tier plus Premium at USD 9.99/month [V-open: S1] (USD 99/year at launch per the Adobe blog of 13 Dec 2021; the earlier USD 99.99 from trackers was wrong; corrected 20 Dec 2026, see lavoro/capitoli/work/H6_adobe_express_2022.md; mid-2022 price still to verify on the t0 snapshot below).
 - Bundling: Premium included in Creative Cloud subscriptions, so part of Express value is captured through Creative Cloud revenue [V-open: S1].
 - Free for K-12 education (customer acquisition for the long run) [V-open: S3].
 - Embed SDK: current docs say "no cost" to access, subject to business approval, "may change" [V-snippet: S41]; 2022 terms not verified.
@@ -187,8 +187,8 @@ Scale: ●●● main, ●● present, ● weak or announced only, – absent.
 ## G. Gaps and open issues
 
 1. **helpx.adobe.com and www.adobe.com not readable** in this session: plan-level credit allowances (Free daily allotment, Premium 250/month), Teams price, ChatGPT app plan exclusions and the AI Assistant status page are [V-snippet]. The student should open: S16, S20, S34, S35 and the Wayback snapshots in section C.
-2. **Exact rename date** (Creative Cloud Express > Adobe Express): bounded between 13 Dec 2021 and 19 Jul 2022; check the 2022-06-02 homepage snapshot.
-3. **Express Premium annual price at t0** (USD 99.99) and whether a Teams plan existed in 2022: open the 2022-06-03 pricing snapshot.
+2. **Exact rename date** (Creative Cloud Express > Adobe Express): bounded between 30 Mar 2022 and 29 Jun 2022 by Adobe's 10-Qs (corrected 20 Dec 2026); check the 2022-06-02 homepage snapshot.
+3. **Express Premium annual price at t0** (USD 99 at launch in Dec 2021; mid-2022 unverified) and whether a Teams plan existed in 2022: open the 2022-06-03 pricing snapshot.
 4. **Free AI allowance history**: monthly credits for free users (Sep 2023) versus "daily allotment" (2026). When did it change? Compare t1 and t2 pricing snapshots.
 5. **AI Assistant GA**: no GA found as of 22 Oct 2026; check Adobe MAX 2026 announcements (10-12 Nov) before the 30 Nov freeze.
 6. **Enterprise AI Assistant features** (template locking, batch creation, approval) announced Oct 2025: shipped or not?
